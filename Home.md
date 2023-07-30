@@ -1,1 +1,1 @@
-Welcome to the metterxp wiki!
+Welcome to the MetterXP wiki!
